@@ -1,7 +1,4 @@
-# Atamyrat Shukurow
-
-**Full-stack developer · AI engineer · Cybersecurity specialist**  
-Ashgabat, Turkmenistan
+<img src="./assets/profile-wave.svg" width="100%" alt="Atamyrat Shukurow · Full-stack development, AI, and security · Ashgabat, Turkmenistan">
 
 I build Laravel backends and Flutter apps. My current focus is Turkmen speech recognition, including fine-tuning Whisper for offline use.
 
